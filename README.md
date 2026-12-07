@@ -8,6 +8,6 @@
 - contact.html - Contact details + validated form
 - css/style.css - All styling (colours, layout, responsive rules, animations)
 - js/script.js - Menu, planner and form validation
-- images/profile.jpg - Your photo
+- images/profile.jpg - my photo
 - audio/welcome.wav - Sample audio on the About page
 
